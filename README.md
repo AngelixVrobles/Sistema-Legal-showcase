@@ -1,17 +1,6 @@
-# Sistema Legal
+<picture><source media="(max-width: 999px)" srcset="screenshots/portada-movil.svg"><img src="screenshots/portada.svg" width="100%" alt="Sistema Legal. La biblioteca jurídica y los expedientes de un bufete en la misma herramienta, desde el préstamo de un libro hasta el pago de un caso. Hecho con Next.js, TypeScript, Prisma, PostgreSQL y Radix UI. En la imagen, se elige el módulo Biblioteca Jurídica y se abre su panel, con los libros, los préstamos y los estantes."></picture>
 
-> Plataforma integral de gestión para bufetes de abogados: biblioteca jurídica y gestión completa de expedientes legales, con autenticación, tablas avanzadas y generación de documentos.
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Radix UI](https://img.shields.io/badge/Radix%20UI-161618?logo=radixui&logoColor=white)
-![Estado](https://img.shields.io/badge/estado-en%20producción-success)
-
-![Portada](screenshots/hero.png)
-
----
+En producción. El código es privado: ver [Sobre el código fuente](#sobre-el-código-fuente).
 
 ## Qué es
 
